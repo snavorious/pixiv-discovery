@@ -2,8 +2,8 @@
 
 Shared id-existence and frontier-detection logic for pixiv content-type
 seeders in this warrior family --
-[`pixiv-ugoira-items`](https://github.com/kanuvutiq/pixiv-ugoira-items)
-and [`pixiv-novel-items`](https://github.com/kanuvutiq/pixiv-novel-items)
+[`pixiv-ugoira-items`](https://github.com/snavorious/pixiv-ugoira-items)
+and [`pixiv-novel-items`](https://github.com/snavorious/pixiv-novel-items)
 both depend on this rather than each carrying their own copy.
 
 ## Why this exists
